@@ -1,0 +1,393 @@
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f4ef;
+    color: #171613;
+    font-family: "IBM Plex Serif", Georgia, serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-header {
+    height: 88px;
+    padding: 0 6.2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(23, 22, 19, .08);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 42px;
+    height: 48px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.brand-copy {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    letter-spacing: -.045em;
+}
+
+.brand-name {
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.brand-copy i,
+.footer-brand i {
+    color: #f5820b;
+    font-style: normal;
+}
+
+.brand-subtitle {
+    font-size: 9px;
+    letter-spacing: .28em;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.nav-cta {
+    padding: 13px 18px;
+    border: 1px solid #171613;
+    font-size: 13px;
+    transition: background .2s, color .2s;
+}
+
+.nav-cta span {
+    color: #f5820b;
+    padding-left: 12px;
+}
+
+.nav-cta:hover {
+    background: #171613;
+    color: white;
+}
+
+.contact-section {
+    padding: 95px 9% 110px;
+}
+
+.title {
+    max-width: 750px;
+    margin-bottom: 75px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #777168;
+    font-size: 10px;
+    letter-spacing: .18em;
+    margin-bottom: 25px;
+}
+
+.eyebrow span {
+    width: 7px;
+    height: 7px;
+    background: #f5820b;
+    border-radius: 50%;
+}
+
+.title h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 400;
+    letter-spacing: -.055em;
+    line-height: 1.1;
+}
+
+.title h1 span {
+    color: #d96800;
+    font-weight: 400;
+}
+
+.subtitle {
+    color: #777168;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 470px;
+    margin-top: 22px;
+}
+.contact-section {
+    background: linear-gradient(to right,  #e2e0db, rgb(225, 216, 204));
+}
+.contact-layout {
+    display: flex;
+    gap: 9%;
+    align-items: flex-start;
+}
+
+.contact-info {
+    flex: 0 0 35%;
+    padding-top: 10px;
+}
+
+.info-label {
+    font-size: 10px;
+    letter-spacing: .18em;
+    color: #d96800;
+    margin-bottom: 25px;
+}
+
+.contact-info h2 {
+    font-size: clamp(30px, 3.2vw, 43px);
+    font-weight: 400;
+    letter-spacing: -.045em;
+    line-height: 1.25;
+}
+
+.contact-info > p:not(.info-label) {
+    color: #777168;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.info-bottom {
+    margin-top: 65px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.orange-line {
+    width: 38px;
+    height: 2px;
+    background: #f5820b;
+    margin-bottom: 20px;
+}
+
+.info-bottom p {
+    font-size: 12px;
+    letter-spacing: .1em;
+}
+
+.info-bottom span:last-child {
+    font-size: 11px;
+    color: #8a8177;
+    margin-top: 8px;
+}
+
+.contact-form {
+    flex: 1;
+    background: #eee8df;
+    padding: clamp(28px, 4vw, 48px);
+}
+
+.form-heading {
+    margin-bottom: 35px;
+}
+
+.form-heading h2 {
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: -.04em;
+}
+
+.form-heading p {
+    font-size: 13px;
+    color: #777168;
+    margin-top: 8px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    font-size: 12px;
+    margin-bottom: 11px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #d7cfc4;
+    background: #f7f4ef;
+    padding: 15px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #171613;
+    outline: none;
+    transition: border .2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #f5820b;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a39a90;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+.contact-form {
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.273);
+    border-radius: 10px;
+}
+.contact-form button {
+    width: 100%;
+    border: none;
+    background: #f5820b;
+    color: #171613;
+    padding: 17px 20px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background .2s;
+}
+
+.contact-form button:hover {
+    background: #ff9a2d;
+}
+
+.contact-form button span {
+    font-size: 18px;
+}
+
+.form-note {
+    color: #8a8177;
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+.site-footer {
+    padding: 30px 6.2%;
+    border-top: 1px solid rgba(23, 22, 19, .1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-brand {
+    font-size: 16px;
+    letter-spacing: -.04em;
+}
+
+.footer-brand > span:last-child {
+    font-size: 9px;
+    letter-spacing: .22em;
+    margin-left: 8px;
+}
+
+.site-footer p,
+.site-footer > a {
+    font-size: 11px;
+    color: #777168;
+}
+
+@media (max-width: 800px) {
+    .contact-section {
+        padding: 75px 6%;
+    }
+
+    .title {
+        margin-bottom: 50px;
+    }
+
+    .contact-layout {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .contact-info {
+        flex: none;
+        width: 100%;
+    }
+
+    .info-bottom {
+        margin-top: 35px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 550px) {
+    .site-header {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .brand img {
+        width: 34px;
+        height: 40px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .contact-section {
+        padding: 60px 5%;
+    }
+
+    .title h1 {
+        font-size: 47px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .site-footer {
+        flex-wrap: wrap;
+    }
+
+    .site-footer p {
+        flex: 0 0 100%;
+        order: 3;
+    }
+}
